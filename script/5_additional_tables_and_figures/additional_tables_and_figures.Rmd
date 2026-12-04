@@ -1,0 +1,56 @@
+---
+title: "Additional tables and figures"
+output: pdf_document
+---
+
+Purpose: Generate additional tables and/or figures
+
+Date created: December 3, 2026
+
+**Note: this RMD was not fully formatted to be knitted, but rather for retrieving and saving relevant tables for this manuscript.**
+
+```{r setup, include=FALSE}
+library(sf)
+library(here)
+library(usmap)
+library(tidyverse)
+
+knitr::opts_chunk$set(echo = TRUE)
+
+dat <- read.csv(here("data", "05_UCMR_WQP_PFAS_combined",
+                     "UCMR_WQP_PFAS_combined.csv"))
+
+dat <- dat %>%
+  group_by(PWSID_or_MonitoringLocationIdentifier) %>%
+  slice(1) %>%
+  ungroup()
+
+```
+
+
+```{r}
+CONUS <- us_map(exclude = c("AK", "HI", "PR"))
+
+dat_sf <- st_as_sf(dat, coords = c(x = "lon", y = "lat"),
+                   crs = 4326)
+
+dat_sf <- st_transform(dat_sf, crs = st_crs(CONUS))
+
+dat_sf <- dat_sf %>%
+  mutate(data_source = ifelse(
+    str_length(PWSID_or_MonitoringLocationIdentifier) == 9, "UCMR 5", "WQP"))
+
+ggplot(dat_sf) +
+  geom_sf(data = CONUS, fill = "whitesmoke") +
+  geom_sf(aes(color = data_source), size = 0.2) +
+  scale_color_manual(values = MetBrewer::met.brewer(name = "Egypt", n = 2),
+                     name = "") +
+  theme_void() +
+  theme(legend.position = "bottom", 
+        legend.text = element_text(face = "bold"))
+
+ggsave(here("figures", "data_source_map.png"), dpi = 600, bg = "white")
+ggsave(here("figures", "data_source_map.tiff"), dpi = 600, bg = "white")
+
+```
+
