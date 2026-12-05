@@ -36,8 +36,30 @@ class, and rock lithology) are retained outside this screen.
 Source and target datasets are screened separately. The continuous
 predictors retained in both are combined with the categorical predictors
 and saved as GeoPackages and predictor lists, with VIF summaries.
-The root README describes the subsequent SHAP-based predictor selection
-using five noise controls.
+## SHAP-based predictor selection
+
+Final training uses the included retained-predictor lists. To repeat the
+SHAP screen, run `modeling/train_model.py` from the figure or table folder
+with the complete post-VIF list supplied through `--predictors`, the
+`--benchmark` option, and `--model cost_ogboost`. Select the compound
+with `--analyte` and the cost anchor with `--anchor`. Benchmark training
+adds five independent standard-normal noise variables.
+
+Use `read_model` and `development_shap` in
+`modeling/model_predictions.py` to calculate ordinal-score SHAP values
+over all development wells. Save the returned `aggregated_task` table
+as a CSV, then pass it and a new predictor-list filename to
+`modeling/select_predictors.py`:
+
+```sh
+python modeling/select_predictors.py /path/to/development_shap.csv /path/to/retained_predictors.txt
+```
+
+Retain a substantive predictor only when its mean absolute SHAP importance
+exceeds the largest importance among the five noise variables. Repeat
+this screen for each analyte and cost anchor. Train the final models with
+the retained list supplied through `--predictors` and omit `--benchmark`
+to exclude noise controls.
 
 ## Model inputs
 
