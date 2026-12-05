@@ -30,4 +30,4 @@ records represent left-censored measurements. The shared
 file is saved under `data/05_UCMR_WQP_PFAS_combined/` and subsequently
 incorporated into `well_data.gpkg`. Covariate extraction and the
 exclusion rule based on the study's method reporting limits (MRLs) are
-described in `../covariate_preparation/README.md`.
+described in `../covariate_preprocessing/README.md`.

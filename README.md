@@ -98,8 +98,7 @@ obtain `prediction_grid/`. The data deposit also includes
 for all four analytes under the manuscript cost matrix.
 `predictor_definitions.csv` describes the predictors, and `README.txt`
 documents the data formats. Each figure or table folder includes the
-retained-predictor lists. Distance to discharge sources is excluded from
-these model configurations.
+retained-predictor lists.
 
 ## Model training and reproduction
 
@@ -162,7 +161,7 @@ python figure_2.py
 
 See individual READMEs for inputs, training commands, and model-based
 reproduction. Predictor-screening instructions are in their
-`modeling/covariate_preparation/README.md` files.
+`modeling/covariate_preprocessing/README.md` files.
 
 ## Software requirements
 
