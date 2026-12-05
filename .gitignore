@@ -39,7 +39,6 @@ vignettes/*.pdf
 # R Environment Variables
 .Renviron
 .DS_Store
-.Rprofile
         
 # pkgdown site
 docs/
@@ -52,9 +51,31 @@ rsconnect/
 
 # data files
 data
-<<<<<<< HEAD
-=======
+# Manuscript figures are included; temporary build files are not.
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*-compile.err
+tex-cache/
+figures/Main-Figure-3/matched_test_losses.csv
 
-# figures for now
-figures
->>>>>>> 6ff98ad (updating PFAS data processing scripts)
+# Local model artifacts and credentials must not enter the publication repo.
+*.gpkg
+*.pkl
+*.npz
+*.tif
+*.tiff
+__pycache__/
+.pytest_cache/
+.env
+.aws/
+
+# Model-derived local results can contain individual well records.
+**/results/
+
+# Installed R packages and package downloads stay local.
+renv/cache/
+renv/local-packages/

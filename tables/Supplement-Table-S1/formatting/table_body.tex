@@ -1,0 +1,63 @@
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{1.65in}>{\raggedright\arraybackslash}p{2.05in}*{8}{c}@{}}
+\caption[Predictors retained in the PFAS models]{Predictors retained in the PFAS models. The candidate set contained 57 predictors (54 numeric and three categorical); 56 remained after VIF screening, which removed soil sand percentage. The table lists the 42 distinct predictors retained in at least one cost-sensitive OGBoost model after SHAP screening, using the $3\times$MRL class definition. Lower and Upper denote the cost anchors. A bullet indicates inclusion; a dash indicates exclusion. Counts refer to predictors before one-hot encoding and exclude the five noise benchmarks.}\label{tab:predictors}\\
+\toprule
+ & & \multicolumn{2}{c}{PFOA} & \multicolumn{2}{c}{PFOS} & \multicolumn{2}{c}{PFBA} & \multicolumn{2}{c}{PFPeA} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+Variable & Description & Lower & Upper & Lower & Upper & Lower & Upper & Lower & Upper \\
+\midrule
+\endfirsthead
+\multicolumn{10}{l}{\textbf{Table S1 (continued)}}\\
+\toprule
+ & & \multicolumn{2}{c}{PFOA} & \multicolumn{2}{c}{PFOS} & \multicolumn{2}{c}{PFBA} & \multicolumn{2}{c}{PFPeA} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+Variable & Description & Lower & Upper & Lower & Upper & Lower & Upper & Lower & Upper \\
+\midrule
+\endhead
+\midrule\multicolumn{10}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Number of predictors} & & 29 & 33 & 16 & 16 & 11 & 12 & 20 & 18 \\\midrule
+\texttt{\detokenize{a_c_org}} & A-horizon organic carbon & $\bullet$ & $\bullet$ & -- & -- & -- & -- & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{aquifer_lithology}} & Aquifer lithology class (categorical) & $\bullet$ & $\bullet$ & -- & -- & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{awc}} & Available water capacity & $\bullet$ & $\bullet$ & -- & -- & -- & -- & -- & -- \\
+\texttt{\detokenize{awc25}} & Available water capacity in the upper 25 cm & -- & -- & -- & -- & -- & -- & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{bedrock_depth}} & Depth to bedrock & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & -- & -- & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{bfi}} & Base-flow index & -- & -- & -- & -- & $\bullet$ & $\bullet$ & -- & -- \\
+\texttt{\detokenize{c_al}} & C-horizon aluminium & -- & -- & -- & -- & $\bullet$ & $\bullet$ & -- & -- \\
+\texttt{\detokenize{c_amorph}} & C-horizon amorphous material & $\bullet$ & $\bullet$ & -- & -- & -- & -- & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{c_ca}} & C-horizon calcium & $\bullet$ & $\bullet$ & -- & -- & -- & -- & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{c_calcite}} & C-horizon calcite & -- & $\bullet$ & $\bullet$ & $\bullet$ & -- & -- & -- & -- \\
+\texttt{\detokenize{c_k}} & C-horizon potassium & $\bullet$ & $\bullet$ & -- & -- & -- & -- & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{c_p}} & C-horizon phosphorus & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & -- & -- & -- & -- \\
+\texttt{\detokenize{c_tot_clay}} & C-horizon clay fraction & $\bullet$ & $\bullet$ & -- & -- & -- & -- & -- & -- \\
+\texttt{\detokenize{cec}} & Cation-exchange capacity & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & -- & -- & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{dist_fed_suspected}} & Distance to a suspected federal PFAS site & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & -- & -- & -- & -- \\
+\texttt{\detokenize{dist_naics_collapsed}} & Distance to the nearest source in the collapsed NAICS groups & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & -- & -- & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{dist_part139_airports}} & Distance to a Part 139 airport & $\bullet$ & $\bullet$ & -- & -- & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{dist_spills}} & Distance to a PFAS spill site & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{dist_superfund_npl}} & Distance to a National Priorities List site & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & -- & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{dist_superfund_pfas}} & Distance to a PFAS-related Superfund site & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{dist_treatment_plants}} & Distance to a treatment plant & $\bullet$ & $\bullet$ & -- & -- & -- & -- & $\bullet$ & -- \\
+\texttt{\detokenize{ec}} & Soil electrical conductivity & $\bullet$ & $\bullet$ & -- & -- & -- & -- & -- & -- \\
+\texttt{\detokenize{elev}} & Land-surface elevation & $\bullet$ & $\bullet$ & $\bullet$ & -- & -- & $\bullet$ & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{et}} & Evapotranspiration & -- & $\bullet$ & -- & $\bullet$ & -- & -- & -- & -- \\
+\texttt{\detokenize{lith}} & Collapsed rock lithology class (categorical) & -- & -- & -- & -- & $\bullet$ & $\bullet$ & -- & -- \\
+\texttt{\detokenize{n_sep_km2}} & Nitrogen loading from septic systems per unit area & -- & -- & $\bullet$ & $\bullet$ & -- & -- & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{org_matter}} & Soil organic-matter percentage & $\bullet$ & -- & -- & -- & -- & -- & -- & -- \\
+\texttt{\detokenize{p_clay}} & Soil clay percentage & $\bullet$ & $\bullet$ & -- & -- & -- & -- & -- & -- \\
+\texttt{\detokenize{p_devland}} & Developed-land percentage & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{p_forest}} & Forest-cover percentage & -- & $\bullet$ & -- & -- & -- & -- & -- & -- \\
+\texttt{\detokenize{p_hwetlands}} & Emergent herbaceous wetland percentage & $\bullet$ & $\bullet$ & -- & -- & -- & -- & -- & -- \\
+\texttt{\detokenize{p_pasture}} & Pasture percentage & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & -- & -- & -- & -- \\
+\texttt{\detokenize{pH}} & Soil pH & $\bullet$ & $\bullet$ & -- & -- & $\bullet$ & $\bullet$ & -- & -- \\
+\texttt{\detokenize{precip}} & Average annual precipitation & -- & $\bullet$ & -- & -- & -- & -- & -- & -- \\
+\texttt{\detokenize{quickflow}} & Quickflow & $\bullet$ & $\bullet$ & -- & -- & -- & -- & -- & -- \\
+\texttt{\detokenize{recharge}} & Groundwater recharge & -- & -- & -- & -- & -- & $\bullet$ & -- & -- \\
+\texttt{\detokenize{slope}} & Land-surface slope & -- & -- & -- & -- & $\bullet$ & -- & -- & -- \\
+\texttt{\detokenize{soil_depth}} & Soil depth & -- & -- & -- & -- & -- & $\bullet$ & -- & -- \\
+\texttt{\detokenize{trans}} & Aquifer transmissivity & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & -- & -- & $\bullet$ & -- \\
+\texttt{\detokenize{unsat_tt}} & Unsaturated-zone travel time & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & -- & -- & -- & -- \\
+\texttt{\detokenize{unsat_wc}} & Unsaturated-zone water content & -- & $\bullet$ & -- & -- & -- & -- & $\bullet$ & $\bullet$ \\
+\texttt{\detokenize{well_depth}} & Well depth & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & -- & -- & $\bullet$ & $\bullet$ \\
+\end{longtable}

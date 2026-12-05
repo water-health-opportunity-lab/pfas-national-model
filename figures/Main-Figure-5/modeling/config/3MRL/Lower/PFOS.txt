@@ -1,0 +1,16 @@
+dist_superfund_pfas
+p_devland
+well_depth
+c_calcite
+dist_superfund_npl
+n_sep_km2
+dist_naics_collapsed
+cec
+bedrock_depth
+dist_spills
+unsat_tt
+trans
+c_p
+dist_fed_suspected
+p_pasture
+elev

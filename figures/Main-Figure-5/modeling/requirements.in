@@ -1,0 +1,16 @@
+# Dependency inventory, not a production version lock.
+numpy
+pandas
+scipy
+scikit-learn
+geopandas
+torch
+ogboost
+xgboost
+shap
+cloudpickle
+pyproj
+matplotlib
+Pillow
+rasterio
+pypdfium2

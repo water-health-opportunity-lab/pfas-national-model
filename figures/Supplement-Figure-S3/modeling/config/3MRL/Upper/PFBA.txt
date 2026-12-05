@@ -1,0 +1,12 @@
+dist_superfund_pfas
+dist_spills
+p_devland
+pH
+lith
+aquifer_lithology
+dist_part139_airports
+bfi
+c_al
+elev
+recharge
+soil_depth

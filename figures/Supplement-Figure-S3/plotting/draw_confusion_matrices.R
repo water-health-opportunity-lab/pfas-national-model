@@ -1,0 +1,8 @@
+script_file <- sub("^--file=", "", grep("^--file=", commandArgs(), value = TRUE)[1])
+figure_folder <- dirname(dirname(normalizePath(script_file)))
+arguments <- commandArgs(trailingOnly = TRUE)
+source(file.path(figure_folder, "plotting/figure_helpers.R"))
+source(file.path(figure_folder, "plotting/plot_confusion_matrices.R"))
+input <- if (length(arguments)) arguments[1] else file.path(figure_folder, "Supplement-Figure-S3.csv")
+output <- if (length(arguments) >= 2) arguments[2] else file.path(figure_folder, "Supplement-Figure-S3")
+plot_confusion_matrices(input, output, analytes = c("PFBA", "PFPeA"))

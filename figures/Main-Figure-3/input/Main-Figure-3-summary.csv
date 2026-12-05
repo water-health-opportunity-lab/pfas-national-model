@@ -1,0 +1,9 @@
+"region","analyte","method","n","mean_loss","high_to_low"
+"delaware","PFOA","OGBoost",60,1281.66666666667,0
+"delaware","PFOA","Cost-sensitive OGBoost",60,666.666666666667,0
+"delaware","PFOS","OGBoost",73,2905.6570268899,4
+"delaware","PFOS","Cost-sensitive OGBoost",73,610.27397260274,0
+"mississippi","PFOA","OGBoost",91,75.2747252747252,0
+"mississippi","PFOA","Cost-sensitive OGBoost",91,113.736263736264,0
+"mississippi","PFOS","OGBoost",82,167.073170731707,0
+"mississippi","PFOS","Cost-sensitive OGBoost",82,196.951219512195,0

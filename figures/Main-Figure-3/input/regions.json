@@ -1,0 +1,12 @@
+{
+  "regions": ["delaware", "mississippi"],
+  "bounds": {
+    "delaware": [1602750.8622, 1895705.9927, 1801494.7368, 2156360.6897],
+    "mississippi": [314278.1661, 829005.3161, 710790.1985, 1455419.3139]
+  },
+  "padding_km": 100,
+  "previous_padding_km": 30,
+  "selection": "Previously selected illustrative regions; no new outcome-based selection",
+  "split": "test",
+  "analytes": ["PFOA", "PFOS"]
+}

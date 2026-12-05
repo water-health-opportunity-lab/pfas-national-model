@@ -1,0 +1,16 @@
+\documentclass[border=2pt]{standalone}
+\pdfminorversion=7
+\usepackage{graphicx}
+\usepackage{mathpazo}
+\providecommand{\ShapSource}{input/SHAP-summary.pdf}
+\begin{document}
+\begin{minipage}{6.8in}
+\centering
+% Preserve the original PFOA/PFOS panels and all development-well points.
+\includegraphics[trim=331 329 0 0,clip,width=.495\linewidth]{\ShapSource}%
+\hfill
+\includegraphics[trim=0 62 331 265,clip,width=.495\linewidth]{\ShapSource}\par
+\vspace{4pt}
+\includegraphics[trim=295 7 200 540,clip,width=.27\linewidth]{\ShapSource}
+\end{minipage}
+\end{document}

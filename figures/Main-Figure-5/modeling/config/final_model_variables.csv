@@ -1,0 +1,43 @@
+"variable","description","type","PFOA Lower","PFOA Upper","PFOS Lower","PFOS Upper","PFBA Lower","PFBA Upper","PFPeA Lower","PFPeA Upper"
+"a_c_org","A-horizon organic carbon","Numeric",TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE
+"aquifer_lithology","Aquifer lithology class","Categorical",TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,TRUE
+"awc","Available water capacity","Numeric",TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+"awc25","Available water capacity in the upper 25 cm","Numeric",FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE
+"bedrock_depth","Depth to bedrock","Numeric",TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE
+"bfi","Base-flow index","Numeric",FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE
+"c_al","C-horizon aluminium","Numeric",FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE
+"c_amorph","C-horizon amorphous material","Numeric",TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE
+"c_ca","C-horizon calcium","Numeric",TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE
+"c_calcite","C-horizon calcite","Numeric",FALSE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"c_k","C-horizon potassium","Numeric",TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE
+"c_p","C-horizon phosphorus","Numeric",TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"c_tot_clay","C-horizon clay fraction","Numeric",TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+"cec","Cation-exchange capacity","Numeric",TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE
+"dist_fed_suspected","Distance to a suspected federal PFAS site","Numeric",TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"dist_naics_collapsed","Distance to the nearest source in the collapsed NAICS groups","Numeric",TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE
+"dist_part139_airports","Distance to a Part 139 airport","Numeric",TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,TRUE
+"dist_spills","Distance to a PFAS spill site","Numeric",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"dist_superfund_npl","Distance to a National Priorities List site","Numeric",TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE
+"dist_superfund_pfas","Distance to a PFAS-related Superfund site","Numeric",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"dist_treatment_plants","Distance to a treatment plant","Numeric",TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE
+"ec","Soil electrical conductivity","Numeric",TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+"elev","Land-surface elevation","Numeric",TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE
+"et","Evapotranspiration","Numeric",FALSE,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE
+"lith","Collapsed rock lithology class","Categorical",FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE
+"n_sep_km2","Nitrogen loading from septic systems per unit area","Numeric",FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE
+"org_matter","Soil organic-matter percentage","Numeric",TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+"p_clay","Soil clay percentage","Numeric",TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+"p_devland","Developed-land percentage","Numeric",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"p_forest","Forest-cover percentage","Numeric",FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+"p_hwetlands","Emergent herbaceous wetland percentage","Numeric",TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+"p_pasture","Pasture percentage","Numeric",TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"pH","Soil pH","Numeric",TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE
+"precip","Average annual precipitation","Numeric",FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+"quickflow","Quickflow","Numeric",TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+"recharge","Groundwater recharge","Numeric",FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE
+"slope","Land-surface slope","Numeric",FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE
+"soil_depth","Soil depth","Numeric",FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE
+"trans","Aquifer transmissivity","Numeric",TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE
+"unsat_tt","Unsaturated-zone travel time","Numeric",TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"unsat_wc","Unsaturated-zone water content","Numeric",FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE
+"well_depth","Well depth","Numeric",TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE
